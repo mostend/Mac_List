@@ -34,3 +34,4 @@
 | CoreInject | 注入工具 | https://github.com/QiuChenly/CoreInject |      |
 | OrbStack | 轻量化虚拟机 | https://orbstack.dev/ |          |
 | QuickRecorder | 录屏软件 | https://github.com/lihaoyun6/QuickRecorder | brew install lihaoyun6/tap/quickrecorder |
+| DirDeck | 原生 Mac 一站式文件工作台（多窗格/闪电搜索/压缩包直编/文件导图/磁盘清理等 24 项能力，7 天免费试用） | https://dirdeck.com/ | Mac App Store |
