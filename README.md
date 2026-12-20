@@ -21,6 +21,7 @@
 | Ice | 菜单栏管理软件 | https://github.com/jordanbaird/Ice | brew install jordanbaird-ice |
 | office 365 | 办公软件 |       |      |
 | Anydesk | 远程工具 | https://anydesk.com.cn/en | brew install anydesk |
+| GG远程 | 远程工具：低延迟跨平台远程桌面，支持远程终端、远程文件编辑与文件传输，可用于手机玩电脑、远程办公和远程编程 | https://www.ggremote.com/ | brew tap miounet11/tap && brew install --cask miounet11/tap/ggremote | 
 | PDFgear | PDF编辑软件 | https://www.pdfgear.com/ |        |
 | Draw.io | 画图软件 | https://github.com/jgraph/drawio-desktop | brew install drawio |
 | vscode | 编辑器 | https://code.visualstudio.com/ | brew install visual-studio-code | 
