@@ -12,6 +12,7 @@
 | keka | 解压缩软件 | https://github.com/aonez/Keka | brew install keka | 
 | capcap | 截图软件 | https://github.com/realskyrin/capcap | brew tap realskyrin/tap && brew trust realskyrin/capcap && brew install --cask realskyrin/tap/capcap  |
 | bob | 翻译软件 | [商店](https://apps.apple.com/cn/app/bob-%E7%BF%BB%E8%AF%91%E5%92%8C-ocr-%E5%B7%A5%E5%85%B7/id1630034110?mt=12) |    |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | - | - |
 | Input Source Pro | 自动切换输入法 | https://inputsource.pro/ | brew install --cask input-source-pro |
 | Latest | 软件更新工具 | https://github.com/mangerlahn/Latest |    |
 | LICEcap | 动态图软件 | https://www.cockos.com/licecap/ | brew install licecap | 
